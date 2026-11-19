@@ -125,6 +125,7 @@ input::placeholder { font-size:14px }
 .form input { margin-top:4px; color:var(--fg) }
 .form .wide { grid-column:1 / -1 }
 .hedges td, .hedges th { padding-left:8px }
+.hedges td:first-child, .hedges th:first-child { padding-left:0 }
 .hedges tr.sc td { text-align:left; white-space:normal; padding-top:0; font-size:13px; color:var(--fg2) }
 .hedges tr.opt td { border-bottom:0; padding-bottom:4px }
 .status { font-weight:600; white-space:nowrap }
