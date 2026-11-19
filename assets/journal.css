@@ -1,0 +1,11 @@
+/* Public trades journal: layout only. Colours, type and rows come from site.css (copied from the app at publish time). */
+.back { display:inline-flex; align-items:center; min-height:44px; color:var(--fg2); font-size:13px; font-weight:600 }
+.row .v.wrap { white-space:normal; text-align:right }
+.row .l > div.full { overflow:visible; text-overflow:clip; overflow-wrap:anywhere }
+td.mark { width:28px; font-weight:600 }
+td.none { text-align:right; white-space:normal; color:var(--fg2); font-size:13px }
+.noterow { padding:12px 0; border-bottom:1px solid var(--line) }
+.noterow .sub { margin-top:4px; overflow-wrap:anywhere }
+.noterow .sub a, .foot a { text-decoration:underline }
+.foot { margin-top:32px }
+.chart svg circle { stroke:var(--bg); stroke-width:2 }

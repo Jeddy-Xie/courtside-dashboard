@@ -1,0 +1,868 @@
+{
+ "schema": 1,
+ "series": [
+  {
+   "cum": 2865.06,
+   "date": "2026-11-17",
+   "game": "NYK vs TOR",
+   "id": "7abc0cd763",
+   "pnl": 2865.06
+  },
+  {
+   "cum": 4473.52,
+   "date": "2026-11-17",
+   "game": "LAL vs CHA",
+   "id": "847ff6c0ec",
+   "pnl": 1608.46
+  },
+  {
+   "cum": 4171.42,
+   "date": "2026-11-17",
+   "game": "LAL vs CHA",
+   "id": "6a6eaea120",
+   "pnl": -302.1
+  },
+  {
+   "cum": 3945.5,
+   "date": "2026-11-18",
+   "game": "DEN vs BOS",
+   "id": "d9942f8a80",
+   "pnl": -225.92
+  },
+  {
+   "cum": 4878.23,
+   "date": "2026-11-18",
+   "game": "DEN vs BOS",
+   "id": "201cb86dbe",
+   "pnl": 932.73
+  }
+ ],
+ "summary": {
+  "lost": 2,
+  "luck": 0.012698,
+  "net": 4878.23,
+  "return_on_stake": 2.502,
+  "staked": 1949.77,
+  "trades": 5,
+  "won": 3
+ },
+ "trades": [
+  {
+   "correlations": {
+    "before": "2026-11-18",
+    "cross_team": false,
+    "joint": [
+     {
+      "hi": 0.5131,
+      "independent": 0.3942,
+      "k": 30,
+      "legs": [
+       "DEN win",
+       "Murray 20+",
+       "Jokic 20+"
+      ],
+      "lift": 1.015,
+      "lo": 0.2966,
+      "n": 75,
+      "p": 0.4,
+      "team": "DEN"
+     }
+    ],
+    "last_game": "2026-11-16",
+    "legs": [
+     {
+      "hist": {
+       "hi": 0.7378,
+       "k": 61,
+       "lo": 0.5483,
+       "n": 94,
+       "p": 0.6489
+      },
+      "label": "DEN win",
+      "team": "DEN"
+     },
+     {
+      "hist": {
+       "hi": 0.8364,
+       "k": 66,
+       "lo": 0.659,
+       "n": 87,
+       "p": 0.7586
+      },
+      "label": "Murray 20+",
+      "team": "DEN"
+     },
+     {
+      "hist": {
+       "hi": 0.9085,
+       "k": 65,
+       "lo": 0.7471,
+       "n": 77,
+       "p": 0.8442
+      },
+      "label": "Jokic 20+",
+      "team": "DEN"
+     }
+    ],
+    "lift": 1.015,
+    "pairs": [
+     {
+      "a": "DEN win",
+      "b": "Murray 20+",
+      "lift": 1.055,
+      "n": 87,
+      "phi": 0.127,
+      "why": null
+     },
+     {
+      "a": "DEN win",
+      "b": "Jokic 20+",
+      "lift": 0.971,
+      "n": 77,
+      "phi": -0.091,
+      "why": null
+     },
+     {
+      "a": "Murray 20+",
+      "b": "Jokic 20+",
+      "lift": 1.039,
+      "n": 75,
+      "phi": 0.148,
+      "why": null
+     }
+    ]
+   },
+   "cost": 138.27,
+   "cost_per": 0.1291,
+   "date": "2026-11-18",
+   "espn_event_id": "401910015",
+   "game": "DEN vs BOS",
+   "id": "201cb86dbe",
+   "label": "DEN win + J. Murray 20+ Points + N. Jokic 20+ Points",
+   "legs": [
+    {
+     "actual": "105–101",
+     "by": 4,
+     "hit": true,
+     "side": "Yes",
+     "text": "DEN win"
+    },
+    {
+     "actual": "21 pts",
+     "by": 1,
+     "hit": true,
+     "side": "Yes",
+     "text": "J. Murray 20+ Points"
+    },
+    {
+     "actual": "24 pts",
+     "by": 4,
+     "hit": true,
+     "side": "Yes",
+     "text": "N. Jokic 20+ Points"
+    }
+   ],
+   "notes": [],
+   "opp": "BOS",
+   "pnl": 932.73,
+   "qty": 1071,
+   "result": "won",
+   "score": {
+    "after": [
+     [
+      24,
+      30
+     ],
+     [
+      49,
+      61
+     ],
+     [
+      80,
+      80
+     ]
+    ],
+    "final": [
+     105,
+     101
+    ],
+    "ot": null,
+    "regulation": [
+     105,
+     101
+    ],
+    "teams": [
+     "DEN",
+     "BOS"
+    ]
+   },
+   "team": "DEN",
+   "when": "2026-11-19T00:40"
+  },
+  {
+   "correlations": {
+    "before": "2026-11-18",
+    "cross_team": true,
+    "joint": [
+     {
+      "hi": 0.9809,
+      "independent": 0.931,
+      "k": 27,
+      "legs": [
+       "Tatum 15+"
+      ],
+      "lift": null,
+      "lo": 0.7804,
+      "n": 29,
+      "p": 0.931,
+      "team": "BOS"
+     },
+     {
+      "hi": 0.4865,
+      "independent": 0.3627,
+      "k": 28,
+      "legs": [
+       "DEN win",
+       "Murray 20+",
+       "Jokić 20+",
+       "Over 212.5"
+      ],
+      "lift": 1.029,
+      "lo": 0.2726,
+      "n": 75,
+      "p": 0.3733,
+      "team": "DEN"
+     }
+    ],
+    "last_game": "2026-11-16",
+    "legs": [
+     {
+      "hist": {
+       "hi": 0.7378,
+       "k": 61,
+       "lo": 0.5483,
+       "n": 94,
+       "p": 0.6489
+      },
+      "label": "DEN win",
+      "team": "DEN"
+     },
+     {
+      "hist": {
+       "hi": 0.9809,
+       "k": 27,
+       "lo": 0.7804,
+       "n": 29,
+       "p": 0.931
+      },
+      "label": "Tatum 15+",
+      "team": "BOS"
+     },
+     {
+      "hist": {
+       "hi": 0.8364,
+       "k": 66,
+       "lo": 0.659,
+       "n": 87,
+       "p": 0.7586
+      },
+      "label": "Murray 20+",
+      "team": "DEN"
+     },
+     {
+      "hist": {
+       "hi": 0.9085,
+       "k": 65,
+       "lo": 0.7471,
+       "n": 77,
+       "p": 0.8442
+      },
+      "label": "Jokić 20+",
+      "team": "DEN"
+     },
+     {
+      "hist": {
+       "hi": 0.9174,
+       "k": 81,
+       "lo": 0.7776,
+       "n": 94,
+       "p": 0.8617
+      },
+      "label": "Over 212.5",
+      "team": "DEN"
+     }
+    ],
+    "lift": 1.029,
+    "pairs": [
+     {
+      "a": "DEN win",
+      "b": "Tatum 15+",
+      "lift": null,
+      "n": null,
+      "phi": null,
+      "why": "not estimated (different teams)"
+     },
+     {
+      "a": "DEN win",
+      "b": "Murray 20+",
+      "lift": 1.055,
+      "n": 87,
+      "phi": 0.127,
+      "why": null
+     },
+     {
+      "a": "DEN win",
+      "b": "Jokić 20+",
+      "lift": 0.971,
+      "n": 77,
+      "phi": -0.091,
+      "why": null
+     },
+     {
+      "a": "DEN win",
+      "b": "Over 212.5",
+      "lift": 0.989,
+      "n": 94,
+      "phi": -0.036,
+      "why": null
+     },
+     {
+      "a": "Tatum 15+",
+      "b": "Murray 20+",
+      "lift": null,
+      "n": null,
+      "phi": null,
+      "why": "not estimated (different teams)"
+     },
+     {
+      "a": "Tatum 15+",
+      "b": "Jokić 20+",
+      "lift": null,
+      "n": null,
+      "phi": null,
+      "why": "not estimated (different teams)"
+     },
+     {
+      "a": "Tatum 15+",
+      "b": "Over 212.5",
+      "lift": null,
+      "n": null,
+      "phi": null,
+      "why": "not estimated (different teams)"
+     },
+     {
+      "a": "Murray 20+",
+      "b": "Jokić 20+",
+      "lift": 1.039,
+      "n": 75,
+      "phi": 0.148,
+      "why": null
+     },
+     {
+      "a": "Murray 20+",
+      "b": "Over 212.5",
+      "lift": 1.027,
+      "n": 87,
+      "phi": 0.134,
+      "why": null
+     },
+     {
+      "a": "Jokić 20+",
+      "b": "Over 212.5",
+      "lift": 1.001,
+      "n": 77,
+      "phi": 0.009,
+      "why": null
+     }
+    ]
+   },
+   "cost": 225.92,
+   "cost_per": 0.157,
+   "date": "2026-11-18",
+   "espn_event_id": "401910015",
+   "game": "DEN vs BOS",
+   "id": "d9942f8a80",
+   "label": "DEN win + J. Tatum 15+ Points + J. Murray 20+ Points + N. Jokić 20+ Points + Over 212.5",
+   "legs": [
+    {
+     "actual": "105–101",
+     "by": 4,
+     "hit": true,
+     "side": "Yes",
+     "text": "DEN win"
+    },
+    {
+     "actual": "24 pts",
+     "by": 9,
+     "hit": true,
+     "side": "Yes",
+     "text": "J. Tatum 15+ Points"
+    },
+    {
+     "actual": "21 pts",
+     "by": 1,
+     "hit": true,
+     "side": "Yes",
+     "text": "J. Murray 20+ Points"
+    },
+    {
+     "actual": "24 pts",
+     "by": 4,
+     "hit": true,
+     "side": "Yes",
+     "text": "N. Jokić 20+ Points"
+    },
+    {
+     "actual": "206",
+     "by": -6.5,
+     "hit": false,
+     "side": "Yes",
+     "text": "Over 212.5"
+    }
+   ],
+   "notes": [],
+   "opp": "BOS",
+   "pnl": -225.92,
+   "qty": 1439,
+   "result": "lost",
+   "score": {
+    "after": [
+     [
+      24,
+      30
+     ],
+     [
+      49,
+      61
+     ],
+     [
+      80,
+      80
+     ]
+    ],
+    "final": [
+     105,
+     101
+    ],
+    "ot": null,
+    "regulation": [
+     105,
+     101
+    ],
+    "teams": [
+     "DEN",
+     "BOS"
+    ]
+   },
+   "team": "DEN",
+   "when": "2026-11-19T00:24"
+  },
+  {
+   "correlations": {
+    "before": "2026-11-17",
+    "cross_team": false,
+    "joint": [
+     {
+      "hi": 0.3578,
+      "independent": 0.211,
+      "k": 19,
+      "legs": [
+       "LAL win",
+       "Doncic 40+"
+      ],
+      "lift": 1.185,
+      "lo": 0.1663,
+      "n": 76,
+      "p": 0.25,
+      "team": "LAL"
+     }
+    ],
+    "last_game": "2026-11-15",
+    "legs": [
+     {
+      "hist": {
+       "hi": 0.7622,
+       "k": 65,
+       "lo": 0.5783,
+       "n": 96,
+       "p": 0.6771
+      },
+      "label": "LAL win",
+      "team": "LAL"
+     },
+     {
+      "hist": {
+       "hi": 0.4133,
+       "k": 23,
+       "lo": 0.2109,
+       "n": 76,
+       "p": 0.3026
+      },
+      "label": "Doncic 40+",
+      "team": "LAL"
+     }
+    ],
+    "lift": 1.185,
+    "pairs": [
+     {
+      "a": "LAL win",
+      "b": "Doncic 40+",
+      "lift": 1.185,
+      "n": 76,
+      "phi": 0.185,
+      "why": null
+     }
+    ]
+   },
+   "cost": 302.1,
+   "cost_per": 0.318,
+   "date": "2026-11-17",
+   "espn_event_id": "401910005",
+   "game": "LAL vs CHA",
+   "id": "6a6eaea120",
+   "label": "LAL win + L. Doncic 40+ Points",
+   "legs": [
+    {
+     "actual": "118–114",
+     "by": 4,
+     "hit": true,
+     "side": "Yes",
+     "text": "LAL win"
+    },
+    {
+     "actual": "36 pts",
+     "by": -4,
+     "hit": false,
+     "side": "Yes",
+     "text": "L. Doncic 40+ Points"
+    }
+   ],
+   "notes": [],
+   "opp": "CHA",
+   "pnl": -302.1,
+   "qty": 950,
+   "result": "lost",
+   "score": {
+    "after": [
+     [
+      30,
+      34
+     ],
+     [
+      59,
+      66
+     ],
+     [
+      81,
+      94
+     ]
+    ],
+    "final": [
+     118,
+     114
+    ],
+    "ot": [
+     7,
+     3
+    ],
+    "regulation": [
+     111,
+     111
+    ],
+    "teams": [
+     "LAL",
+     "CHA"
+    ]
+   },
+   "team": "LAL",
+   "when": "2026-11-18T02:27"
+  },
+  {
+   "correlations": {
+    "before": "2026-11-17",
+    "cross_team": false,
+    "joint": [
+     {
+      "hi": 0.7622,
+      "independent": 0.6771,
+      "k": 65,
+      "legs": [
+       "LAL win"
+      ],
+      "lift": null,
+      "lo": 0.5783,
+      "n": 96,
+      "p": 0.6771,
+      "team": "LAL"
+     }
+    ],
+    "last_game": "2026-11-15",
+    "legs": [
+     {
+      "hist": {
+       "hi": 0.7622,
+       "k": 65,
+       "lo": 0.5783,
+       "n": 96,
+       "p": 0.6771
+      },
+      "label": "LAL win",
+      "team": "LAL"
+     }
+    ],
+    "lift": null,
+    "pairs": []
+   },
+   "cost": 333.54,
+   "cost_per": 0.1718,
+   "date": "2026-11-17",
+   "espn_event_id": "401910005",
+   "game": "LAL vs CHA",
+   "id": "847ff6c0ec",
+   "label": "LAL win",
+   "legs": [
+    {
+     "actual": "118–114",
+     "by": 4,
+     "hit": true,
+     "side": "Yes",
+     "text": "LAL win"
+    }
+   ],
+   "notes": [],
+   "opp": "CHA",
+   "pnl": 1608.46,
+   "qty": 1942,
+   "result": "won",
+   "score": {
+    "after": [
+     [
+      30,
+      34
+     ],
+     [
+      59,
+      66
+     ],
+     [
+      81,
+      94
+     ]
+    ],
+    "final": [
+     118,
+     114
+    ],
+    "ot": [
+     7,
+     3
+    ],
+    "regulation": [
+     111,
+     111
+    ],
+    "teams": [
+     "LAL",
+     "CHA"
+    ]
+   },
+   "team": "LAL",
+   "when": "2026-11-18T02:06"
+  },
+  {
+   "correlations": {
+    "before": "2026-11-17",
+    "cross_team": false,
+    "joint": [
+     {
+      "hi": 0.4394,
+      "independent": 0.2526,
+      "k": 23,
+      "legs": [
+       "NYK win",
+       "Brunson 20+",
+       "Towns 15+",
+       "Anunoby 15+"
+      ],
+      "lift": 1.282,
+      "lo": 0.2266,
+      "n": 71,
+      "p": 0.3239,
+      "team": "NYK"
+     }
+    ],
+    "last_game": "2026-11-15",
+    "legs": [
+     {
+      "hist": {
+       "hi": 0.7248,
+       "k": 61,
+       "lo": 0.5357,
+       "n": 96,
+       "p": 0.6354
+      },
+      "label": "NYK win",
+      "team": "NYK"
+     },
+     {
+      "hist": {
+       "hi": 0.8757,
+       "k": 71,
+       "lo": 0.7122,
+       "n": 88,
+       "p": 0.8068
+      },
+      "label": "Brunson 20+",
+      "team": "NYK"
+     },
+     {
+      "hist": {
+       "hi": 0.8681,
+       "k": 71,
+       "lo": 0.7028,
+       "n": 89,
+       "p": 0.7978
+      },
+      "label": "Towns 15+",
+      "team": "NYK"
+     },
+     {
+      "hist": {
+       "hi": 0.7378,
+       "k": 52,
+       "lo": 0.5333,
+       "n": 81,
+       "p": 0.642
+      },
+      "label": "Anunoby 15+",
+      "team": "NYK"
+     }
+    ],
+    "lift": 1.282,
+    "pairs": [
+     {
+      "a": "NYK win",
+      "b": "Brunson 20+",
+      "lift": 1.004,
+      "n": 88,
+      "phi": 0.012,
+      "why": null
+     },
+     {
+      "a": "NYK win",
+      "b": "Towns 15+",
+      "lift": 0.968,
+      "n": 89,
+      "phi": -0.086,
+      "why": null
+     },
+     {
+      "a": "NYK win",
+      "b": "Anunoby 15+",
+      "lift": 1.176,
+      "n": 81,
+      "phi": 0.324,
+      "why": null
+     },
+     {
+      "a": "Brunson 20+",
+      "b": "Towns 15+",
+      "lift": 1.014,
+      "n": 82,
+      "phi": 0.054,
+      "why": null
+     },
+     {
+      "a": "Brunson 20+",
+      "b": "Anunoby 15+",
+      "lift": 0.93,
+      "n": 76,
+      "phi": -0.202,
+      "why": null
+     },
+     {
+      "a": "Towns 15+",
+      "b": "Anunoby 15+",
+      "lift": 1.024,
+      "n": 76,
+      "phi": 0.059,
+      "why": null
+     }
+    ]
+   },
+   "cost": 949.94,
+   "cost_per": 0.249,
+   "date": "2026-11-17",
+   "espn_event_id": "401910002",
+   "game": "NYK vs TOR",
+   "id": "7abc0cd763",
+   "label": "NYK win + J. Brunson 20+ Points + K. Towns 15+ Points + O. Anunoby 15+ Points",
+   "legs": [
+    {
+     "actual": "111–102",
+     "by": 9,
+     "hit": true,
+     "side": "Yes",
+     "text": "NYK win"
+    },
+    {
+     "actual": "31 pts",
+     "by": 11,
+     "hit": true,
+     "side": "Yes",
+     "text": "J. Brunson 20+ Points"
+    },
+    {
+     "actual": "16 pts",
+     "by": 1,
+     "hit": true,
+     "side": "Yes",
+     "text": "K. Towns 15+ Points"
+    },
+    {
+     "actual": "16 pts",
+     "by": 1,
+     "hit": true,
+     "side": "Yes",
+     "text": "O. Anunoby 15+ Points"
+    }
+   ],
+   "notes": [],
+   "opp": "TOR",
+   "pnl": 2865.06,
+   "qty": 3815,
+   "result": "won",
+   "score": {
+    "after": [
+     [
+      23,
+      29
+     ],
+     [
+      54,
+      50
+     ],
+     [
+      80,
+      83
+     ]
+    ],
+    "final": [
+     111,
+     102
+    ],
+    "ot": null,
+    "regulation": [
+     111,
+     102
+    ],
+    "teams": [
+     "NYK",
+     "TOR"
+    ]
+   },
+   "team": "NYK",
+   "when": "2026-11-17T22:27"
+  }
+ ]
+}

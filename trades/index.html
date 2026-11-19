@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/journal.css">
+<script>try { const t = localStorage.getItem("courtside.theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<title>Trades</title>
+</head><body>
+<header class="bar"><div><nav><a href="../index.html">Dashboard</a><a href="../pipeline.html">Pipeline</a><a href="./" aria-current="page">Trades</a></nav><button type="button" class="theme" aria-label="Switch theme">Light</button></div></header>
+<main class="app">
+<div class="label" style="margin-top:16px">Net P/L</div>
+<div class="hero">+$4,878.23</div>
+<div class="sub"><span class="up">+250%</span> on $1,949.77 staked</div>
+<div class="chart" data-pts="[{&quot;x&quot;: 122.4, &quot;y&quot;: 76.7, &quot;cum&quot;: &quot;+$2,865.06&quot;, &quot;text&quot;: &quot;Nov 17 · NYK vs TOR · trade +$2,865.06&quot;}, {&quot;x&quot;: 244.8, &quot;y&quot;: 26.6, &quot;cum&quot;: &quot;+$4,473.52&quot;, &quot;text&quot;: &quot;Nov 17 · LAL vs CHA · trade +$1,608.46&quot;}, {&quot;x&quot;: 367.2, &quot;y&quot;: 36.0, &quot;cum&quot;: &quot;+$4,171.42&quot;, &quot;text&quot;: &quot;Nov 17 · LAL vs CHA · trade −$302.10&quot;}, {&quot;x&quot;: 489.6, &quot;y&quot;: 43.1, &quot;cum&quot;: &quot;+$3,945.50&quot;, &quot;text&quot;: &quot;Nov 18 · DEN vs BOS · trade −$225.92&quot;}, {&quot;x&quot;: 612.0, &quot;y&quot;: 14.0, &quot;cum&quot;: &quot;+$4,878.23&quot;, &quot;text&quot;: &quot;Nov 18 · DEN vs BOS · trade +$932.73&quot;}]"><div style="height:20px"></div><svg viewBox="0 0 640 180" role="img" aria-label="Cumulative profit and loss, one step per settled trade"><line class="cross" x1="0" x2="0" y1="0" y2="180" visibility="hidden"/><path class="ln" d="M0,166.0 L122.4,166.0 L122.4,76.7 L244.8,76.7 L244.8,26.6 L367.2,26.6 L367.2,36.0 L489.6,36.0 L489.6,43.1 L612.0,43.1 L612.0,14.0" style="stroke:var(--up)"/><circle r="4.5" visibility="hidden" style="fill:var(--up)"/></svg><div class="tip"></div></div>
+<div style="margin-top:16px">
+<div class="row tight"><span>Trades<button type="button" class="i" aria-label="What is this" aria-expanded="false" data-note="note1">ⓘ</button></span><span class="v ">5</span></div><p class="note" id="note1" hidden>Settled NBA trades matched to a box score. Staked is what the positions cost, fees included.</p>
+<div class="row tight"><span>Won / lost</span><span class="v ">3 / 2</span></div>
+<div class="row tight"><span>By luck alone<button type="button" class="i" aria-label="What is this" aria-expanded="false" data-note="note2">ⓘ</button></span><span class="v ">1.3% (5 trades)</span></div><p class="note" id="note2" hidden>Chance of doing at least this well if every trade won only as often as its price implied.</p>
+</div>
+<h2>Trades</h2>
+<a class="row" href="201cb86dbe.html"><div class="l"><div>DEN win + J. Murray 20+ Points + N. Jokic 20+ Points</div><div class="sub">Nov 18 · DEN vs BOS · 12.9¢ / contract</div></div><div class="v up">+$932.73</div></a><a class="row" href="d9942f8a80.html"><div class="l"><div>DEN win + J. Tatum 15+ Points + J. Murray 20+ Points + N. Jokić 20+ Points + Over 212.5</div><div class="sub">Nov 18 · DEN vs BOS · 15.7¢ / contract</div></div><div class="v down">−$225.92</div></a><a class="row" href="6a6eaea120.html"><div class="l"><div>LAL win + L. Doncic 40+ Points</div><div class="sub">Nov 17 · LAL vs CHA · 31.8¢ / contract</div></div><div class="v down">−$302.10</div></a><a class="row" href="847ff6c0ec.html"><div class="l"><div>LAL win</div><div class="sub">Nov 17 · LAL vs CHA · 17.2¢ / contract</div></div><div class="v up">+$1,608.46</div></a><a class="row" href="7abc0cd763.html"><div class="l"><div>NYK win + J. Brunson 20+ Points + K. Towns 15+ Points + O. Anunoby 15+ Points</div><div class="sub">Nov 17 · NYK vs TOR · 24.9¢ / contract</div></div><div class="v up">+$2,865.06</div></a>
+<div class="row tight mobileonly" style="margin-top:32px; border-top:1px solid var(--line)"><span>Theme</span><button type="button" class="theme plain" aria-label="Switch theme">Light</button></div>
+<p class="sub foot">Jeddy Xie's own Kalshi trades. Box scores: ESPN. Not a forecast or advice.</p>
+</main>
+<nav class="tabs"><a href="../index.html">Dashboard</a><a href="../pipeline.html">Pipeline</a><a href="./" aria-current="page">Trades</a></nav>
+<script>
+"use strict";
+(function () {
+  const root = document.documentElement;
+  const dark = () => (root.dataset.theme || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")) === "dark";
+  const themes = document.querySelectorAll("button.theme");
+  const label = () => { for (const b of themes) b.textContent = dark() ? "Light" : "Dark"; };
+  for (const b of themes) b.addEventListener("click", () => {
+    root.dataset.theme = dark() ? "light" : "dark";
+    try { localStorage.setItem("courtside.theme", root.dataset.theme); } catch (e) { /* private mode */ }
+    label();
+  });
+  label();
+  for (const b of document.querySelectorAll("button.i")) b.addEventListener("click", (ev) => {
+    ev.preventDefault();
+    const note = document.getElementById(b.dataset.note);
+    note.hidden = !note.hidden;
+    b.setAttribute("aria-expanded", String(!note.hidden));
+  });
+  const box = document.querySelector(".chart[data-pts]");
+  if (!box) return;
+  const pts = JSON.parse(box.dataset.pts), svg = box.querySelector("svg"), tip = box.querySelector(".tip");
+  const cross = svg.querySelector(".cross"), dot = svg.querySelector("circle"), W = svg.viewBox.baseVal.width;
+  const move = (ev) => {
+    const r = svg.getBoundingClientRect(), px = ((ev.clientX - r.left) / r.width) * W;
+    let p = pts[0];
+    for (const q of pts) if (Math.abs(q.x - px) < Math.abs(p.x - px)) p = q;
+    cross.setAttribute("x1", p.x); cross.setAttribute("x2", p.x); cross.setAttribute("visibility", "visible");
+    dot.setAttribute("cx", p.x); dot.setAttribute("cy", p.y); dot.setAttribute("visibility", "visible");
+    const b = document.createElement("b");
+    b.textContent = p.cum;
+    tip.replaceChildren(b, document.createTextNode(" · " + p.text));
+    tip.style.display = "block";
+    tip.style.left = Math.max(16, Math.min(r.width - tip.offsetWidth - 16, (p.x / W) * r.width - tip.offsetWidth / 2)) + "px";
+  };
+  const leave = () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); };
+  svg.addEventListener("pointermove", move); svg.addEventListener("pointerdown", move); svg.addEventListener("pointerleave", leave);
+})();
+</script>
+</body></html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/journal.css">
+<script>try { const t = localStorage.getItem("courtside.theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<title>LAL vs CHA · Nov 17</title>
+</head><body>
+<header class="bar"><div><nav><a href="../index.html">Dashboard</a><a href="../pipeline.html">Pipeline</a><a href="./" aria-current="page">Trades</a></nav><button type="button" class="theme" aria-label="Switch theme">Light</button></div></header>
+<main class="app">
+<a class="back" href="./">‹ Trades</a>
+<div class="label">LAL vs CHA · Nov 17, 2026</div>
+<div class="hero">−$302.10</div>
+<div class="sub"><span class="down">Lost</span> · LAL win + L. Doncic 40+ Points</div>
+<div style="margin-top:12px">
+<div class="row tight"><span>Contracts</span><span class="v ">950</span></div>
+<div class="row tight"><span>Cost / contract = break-even<button type="button" class="i" aria-label="What is this" aria-expanded="false" data-note="note1">ⓘ</button></span><span class="v ">31.8¢</span></div><p class="note" id="note1" hidden>What each contract cost, fees included. It is also the break-even: the share of the time the trade had to win.</p>
+<div class="row tight"><span>Staked, fees included</span><span class="v ">$302.10</span></div>
+<div class="row tight"><span>P/L</span><span class="v down">−$302.10</span></div>
+</div>
+<h2>Legs</h2>
+<table><thead><tr><th>Leg</th><th>Actual</th><th>Margin</th><th></th></tr></thead><tbody><tr><td>LAL win</td><td>118–114</td><td>+4</td><td class="mark up">✓</td></tr><tr><td>L. Doncic 40+ Points</td><td>36 pts</td><td>−4</td><td class="mark down">✗</td></tr></tbody></table>
+<h2>Score</h2>
+<table><thead><tr><th></th><th>Q1</th><th>Half</th><th>Q3</th><th>Q4</th><th>OT</th><th>Final</th></tr></thead><tbody><tr><td>LAL</td><td>30</td><td>59</td><td>81</td><td>111</td><td>7</td><td><b>118</b></td></tr><tr><td>CHA</td><td>34</td><td>66</td><td>94</td><td>111</td><td>3</td><td><b>114</b></td></tr></tbody></table>
+<p class="note"><a href="https://www.espn.com/nba/game/_/gameId/401910005" rel="noopener" style="text-decoration:underline">ESPN box score</a></p>
+<h2>Leg correlations<button type="button" class="i" aria-label="What is this" aria-expanded="false" data-note="note2">ⓘ</button></h2><p class="note" id="note2" hidden>Counted on the legs&#x27; own team&#x27;s games before this game only. Phi is the correlation of two legs hitting (−1 to +1). Lift is how often legs hit together against what independent legs would do: above 1, they tend to hit together. The interval is a 95% Wilson interval.</p><p class="note">As of the trade: games before Nov 17, 2026, the latest on Nov 15, 2026.</p><table><thead><tr><th>Leg</th><th>Hit rate</th></tr></thead><tbody><tr><td>LAL win</td><td>65/96 = 68%</td></tr><tr><td>Doncic 40+</td><td>23/76 = 30%</td></tr></tbody></table><table style="margin-top:16px"><thead><tr><th>Pair</th><th>Phi</th><th>Lift</th><th>Games</th></tr></thead><tbody><tr><td>LAL win × Doncic 40+</td><td>+0.185</td><td>1.19</td><td>76</td></tr></tbody></table><div style="margin-top:16px"><div class="row tight"><span>All legs hit</span><span class="v ">19/76 = 25% <span class="sub">17%–36%</span></span></div><div class="row tight"><span>Parlay lift</span><span class="v ">1.19</span></div></div>
+<div class="row tight mobileonly" style="margin-top:32px; border-top:1px solid var(--line)"><span>Theme</span><button type="button" class="theme plain" aria-label="Switch theme">Light</button></div>
+<p class="sub foot">Jeddy Xie's own Kalshi trades. Box scores: ESPN. Not a forecast or advice.</p>
+</main>
+<nav class="tabs"><a href="../index.html">Dashboard</a><a href="../pipeline.html">Pipeline</a><a href="./" aria-current="page">Trades</a></nav>
+<script>
+"use strict";
+(function () {
+  const root = document.documentElement;
+  const dark = () => (root.dataset.theme || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")) === "dark";
+  const themes = document.querySelectorAll("button.theme");
+  const label = () => { for (const b of themes) b.textContent = dark() ? "Light" : "Dark"; };
+  for (const b of themes) b.addEventListener("click", () => {
+    root.dataset.theme = dark() ? "light" : "dark";
+    try { localStorage.setItem("courtside.theme", root.dataset.theme); } catch (e) { /* private mode */ }
+    label();
+  });
+  label();
+  for (const b of document.querySelectorAll("button.i")) b.addEventListener("click", (ev) => {
+    ev.preventDefault();
+    const note = document.getElementById(b.dataset.note);
+    note.hidden = !note.hidden;
+    b.setAttribute("aria-expanded", String(!note.hidden));
+  });
+  const box = document.querySelector(".chart[data-pts]");
+  if (!box) return;
+  const pts = JSON.parse(box.dataset.pts), svg = box.querySelector("svg"), tip = box.querySelector(".tip");
+  const cross = svg.querySelector(".cross"), dot = svg.querySelector("circle"), W = svg.viewBox.baseVal.width;
+  const move = (ev) => {
+    const r = svg.getBoundingClientRect(), px = ((ev.clientX - r.left) / r.width) * W;
+    let p = pts[0];
+    for (const q of pts) if (Math.abs(q.x - px) < Math.abs(p.x - px)) p = q;
+    cross.setAttribute("x1", p.x); cross.setAttribute("x2", p.x); cross.setAttribute("visibility", "visible");
+    dot.setAttribute("cx", p.x); dot.setAttribute("cy", p.y); dot.setAttribute("visibility", "visible");
+    const b = document.createElement("b");
+    b.textContent = p.cum;
+    tip.replaceChildren(b, document.createTextNode(" · " + p.text));
+    tip.style.display = "block";
+    tip.style.left = Math.max(16, Math.min(r.width - tip.offsetWidth - 16, (p.x / W) * r.width - tip.offsetWidth / 2)) + "px";
+  };
+  const leave = () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); };
+  svg.addEventListener("pointermove", move); svg.addEventListener("pointerdown", move); svg.addEventListener("pointerleave", leave);
+})();
+</script>
+</body></html>
