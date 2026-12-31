@@ -3,10 +3,10 @@
   "by_games": [
    {
     "key": "One game",
-    "n": 73,
-    "net": 653.74,
-    "staked": 4344.33,
-    "won": 28
+    "n": 75,
+    "net": 896.02,
+    "staked": 4474.3,
+    "won": 29
    },
    {
     "key": "Several games",
@@ -18,22 +18,22 @@
   ],
   "by_kind": [
    {
-    "decided": 180,
-    "hit": 116,
+    "decided": 185,
+    "hit": 120,
     "label": "Points",
-    "n": 183,
-    "rate": 0.6444,
-    "rate_hi": 0.7107,
-    "rate_lo": 0.5722
+    "n": 188,
+    "rate": 0.6486,
+    "rate_hi": 0.7138,
+    "rate_lo": 0.5775
    },
    {
-    "decided": 69,
-    "hit": 41,
+    "decided": 71,
+    "hit": 42,
     "label": "Team to win",
-    "n": 69,
-    "rate": 0.5942,
-    "rate_hi": 0.7021,
-    "rate_lo": 0.4764
+    "n": 71,
+    "rate": 0.5915,
+    "rate_hi": 0.6983,
+    "rate_lo": 0.4754
    },
    {
     "decided": 17,
@@ -93,9 +93,9 @@
    {
     "key": 2,
     "label": "2 legs",
-    "n": 20,
-    "net": 917.18,
-    "staked": 1614.13,
+    "n": 21,
+    "net": 867.18,
+    "staked": 1664.13,
     "won": 11
    },
    {
@@ -117,10 +117,10 @@
    {
     "key": 5,
     "label": "5 legs",
-    "n": 9,
-    "net": -190.78,
-    "staked": 511.63,
-    "won": 2
+    "n": 10,
+    "net": 101.5,
+    "staked": 591.6,
+    "won": 3
    },
    {
     "key": 6,
@@ -233,6 +233,17 @@
    },
    {
     "decided": 7,
+    "hit": 6,
+    "n": 7,
+    "name": "Jayson Tatum",
+    "rate": 0.8571,
+    "rate_hi": 0.9743,
+    "rate_lo": 0.4869,
+    "tickets": 7,
+    "what": "Points"
+   },
+   {
+    "decided": 7,
     "hit": 4,
     "n": 7,
     "name": "Nikola Jokić",
@@ -274,17 +285,6 @@
     "rate_lo": 0.6097,
     "tickets": 6,
     "what": "Team"
-   },
-   {
-    "decided": 6,
-    "hit": 5,
-    "n": 6,
-    "name": "Jayson Tatum",
-    "rate": 0.8333,
-    "rate_hi": 0.9699,
-    "rate_lo": 0.4365,
-    "tickets": 6,
-    "what": "Points"
    }
   ],
   "by_phase": [
@@ -297,10 +297,10 @@
    },
    {
     "key": "Q1",
-    "n": 15,
-    "net": 329.34,
-    "staked": 1008.09,
-    "won": 6
+    "n": 17,
+    "net": 571.62,
+    "staked": 1138.06,
+    "won": 7
    },
    {
     "key": "Q2",
@@ -325,10 +325,10 @@
    }
   ],
   "exits": {
-   "back": 3809.03,
-   "cost": 2467.62,
-   "held": 3559.99,
-   "n": 36,
+   "back": 4181.28,
+   "cost": 2547.59,
+   "held": 3933.12,
+   "n": 37,
    "when": [
     {
      "key": "Q2",
@@ -344,11 +344,11 @@
     },
     {
      "key": "Final",
-     "n": 2
+     "n": 3
     }
    ]
   },
-  "n": 80,
+  "n": 82,
   "needed": [
    {
     "hi": 0.05,
@@ -364,11 +364,11 @@
     "hi": 0.1,
     "hit": 1,
     "lo": 0.05,
-    "n": 10,
-    "needed": 0.0879,
-    "rate": 0.1,
-    "rate_hi": 0.4042,
-    "rate_lo": 0.0179
+    "n": 11,
+    "needed": 0.0871,
+    "rate": 0.0909,
+    "rate_hi": 0.3774,
+    "rate_lo": 0.0162
    },
    {
     "hi": 0.2,
@@ -382,13 +382,13 @@
    },
    {
     "hi": 0.35,
-    "hit": 4,
+    "hit": 5,
     "lo": 0.2,
-    "n": 28,
-    "needed": 0.2658,
-    "rate": 0.1429,
-    "rate_hi": 0.3149,
-    "rate_lo": 0.057
+    "n": 29,
+    "needed": 0.264,
+    "rate": 0.1724,
+    "rate_hi": 0.3455,
+    "rate_lo": 0.076
    },
    {
     "hi": 0.5,
@@ -459,6 +459,12 @@
     "net": 198.62,
     "night": "2026-12-29",
     "staked": 419.35
+   },
+   {
+    "n": 2,
+    "net": 242.28,
+    "night": "2026-12-30",
+    "staked": 129.97
    }
   ],
   "overlap": [
@@ -597,6 +603,7 @@
     49.99,
     49.99,
     50.0,
+    50.0,
     52.43,
     54.99,
     55.65,
@@ -611,6 +618,7 @@
     69.99,
     74.85,
     78.45,
+    79.97,
     94.22,
     97.66,
     99.95,
@@ -627,10 +635,30 @@
     326.37
    ],
    "largest": 326.37,
-   "median": 48.21
+   "median": 48.36
   }
  },
  "nights": [
+  {
+   "games": [
+    {
+     "ids": [
+      "9e521af498",
+      "f6e88e736d"
+     ],
+     "key": "26DEC30BOSCHI",
+     "label": "BOS @ CHI",
+     "net": 242.28,
+     "staked": 129.97
+    }
+   ],
+   "lost": 1,
+   "n": 2,
+   "net": 242.28,
+   "night": "2026-12-30",
+   "staked": 129.97,
+   "won": 1
+  },
   {
    "games": [
     {
@@ -1210,9 +1238,9 @@
   }
  },
  "record": {
-  "avg_loss": -44.13,
-  "avg_stake": 56.87,
-  "avg_win": 97.99,
+  "avg_loss": -44.25,
+  "avg_stake": 57.07,
+  "avg_win": 104.69,
   "best": {
    "id": "ff3048085b",
    "pnl": 375.8
@@ -1223,12 +1251,12 @@
   },
   "drawdown": 887.31,
   "loss_streak": 10,
-  "median_stake": 48.21,
-  "n": 80,
-  "nights": 8,
-  "nights_up": 5,
-  "return_on_stake": 0.09862179628082825,
-  "staked": 4549.4,
+  "median_stake": 48.36,
+  "n": 82,
+  "nights": 9,
+  "nights_up": 6,
+  "return_on_stake": 0.14765876603046993,
+  "staked": 4679.37,
   "tickets": [
    {
     "id": "043a3ac025",
@@ -1289,6 +1317,10 @@
    {
     "id": "91565f1a6b",
     "pnl": -51.81
+   },
+   {
+    "id": "f6e88e736d",
+    "pnl": -50.0
    },
    {
     "id": "2e6fe92285",
@@ -1543,6 +1575,10 @@
     "pnl": 234.17
    },
    {
+    "id": "9e521af498",
+    "pnl": 292.28
+   },
+   {
     "id": "637306ece5",
     "pnl": 362.31
    },
@@ -1551,9 +1587,9 @@
     "pnl": 375.8
    }
   ],
-  "win_rate": 0.35,
+  "win_rate": 0.35365853658536583,
   "win_streak": 3,
-  "won": 28,
+  "won": 29,
   "worst": {
    "id": "043a3ac025",
    "pnl": -172.73
@@ -2444,21 +2480,680 @@
    "pnl": 32.46,
    "pnl_hedged": 32.46,
    "short": "LAL · Reaves 20 · Dončić 35 · LAL 1st to 10"
+  },
+  {
+   "cum": 398.67,
+   "cum_hedged": 398.67,
+   "date": "2026-12-30",
+   "game": "CHI vs BOS",
+   "id": "f6e88e736d",
+   "night": "2026-12-30",
+   "pnl": -50.0,
+   "pnl_hedged": -50.0,
+   "short": "CHI · Giddey 15"
+  },
+  {
+   "cum": 690.95,
+   "cum_hedged": 690.95,
+   "date": "2026-12-30",
+   "game": "BOS vs CHI",
+   "id": "9e521af498",
+   "night": "2026-12-30",
+   "pnl": 292.28,
+   "pnl_hedged": 292.28,
+   "short": "BOS · No Tatum 30 · Queta 10 · George 20 · Pritchard 20"
   }
  ],
  "summary": {
-  "lost": 52,
-  "luck": 0.318,
-  "net": 448.67,
-  "net_hedged": 448.67,
+  "lost": 53,
+  "luck": 0.247638,
+  "net": 690.95,
+  "net_hedged": 690.95,
   "paper_hedges": 0,
-  "return_on_stake": 0.0986,
-  "staked": 4549.4,
+  "return_on_stake": 0.1477,
+  "staked": 4679.37,
   "start": 1000.0,
-  "trades": 80,
-  "won": 28
+  "trades": 82,
+  "won": 29
  },
  "trades": [
+  {
+   "back": 372.25,
+   "buy_clock": "Q1 4:18",
+   "buy_phase": "Q1",
+   "correlations": {
+    "before": "2026-12-30",
+    "cross_team": false,
+    "joint": [
+     {
+      "hi": 0.2024,
+      "independent": 0.0409,
+      "k": 1,
+      "legs": [
+       "BOS win",
+       "Queta 10+",
+       "George 20+",
+       "Pritchard 20+"
+      ],
+      "lift": 1.019,
+      "lo": 0.0074,
+      "n": 24,
+      "p": 0.0417,
+      "team": "BOS"
+     }
+    ],
+    "last_game": "2026-12-28",
+    "legs": [
+     {
+      "hist": {
+       "hi": 0.7801,
+       "k": 81,
+       "lo": 0.6154,
+       "n": 115,
+       "p": 0.7043
+      },
+      "label": "BOS win",
+      "team": "BOS"
+     },
+     {
+      "hist": null,
+      "label": "J. Tatum 30+ Points",
+      "team": null
+     },
+     {
+      "hist": {
+       "hi": 0.6207,
+       "k": 56,
+       "lo": 0.434,
+       "n": 106,
+       "p": 0.5283
+      },
+      "label": "Queta 10+",
+      "team": "BOS"
+     },
+     {
+      "hist": {
+       "hi": 0.6601,
+       "k": 13,
+       "lo": 0.3074,
+       "n": 27,
+       "p": 0.4815
+      },
+      "label": "George 20+",
+      "team": "BOS"
+     },
+     {
+      "hist": {
+       "hi": 0.3945,
+       "k": 33,
+       "lo": 0.2244,
+       "n": 109,
+       "p": 0.3028
+      },
+      "label": "Pritchard 20+",
+      "team": "BOS"
+     }
+    ],
+    "lift": 1.019,
+    "pairs": [
+     {
+      "a": "BOS win",
+      "b": "J. Tatum 30+ Points",
+      "lift": null,
+      "n": null,
+      "phi": null,
+      "why": "not estimated"
+     },
+     {
+      "a": "BOS win",
+      "b": "Queta 10+",
+      "lift": 1.085,
+      "n": 106,
+      "phi": 0.14,
+      "why": null
+     },
+     {
+      "a": "BOS win",
+      "b": "George 20+",
+      "lift": 1.088,
+      "n": 27,
+      "phi": 0.158,
+      "why": null
+     },
+     {
+      "a": "BOS win",
+      "b": "Pritchard 20+",
+      "lift": 1.217,
+      "n": 109,
+      "phi": 0.217,
+      "why": null
+     },
+     {
+      "a": "J. Tatum 30+ Points",
+      "b": "Queta 10+",
+      "lift": null,
+      "n": null,
+      "phi": null,
+      "why": "not estimated"
+     },
+     {
+      "a": "J. Tatum 30+ Points",
+      "b": "George 20+",
+      "lift": null,
+      "n": null,
+      "phi": null,
+      "why": "not estimated"
+     },
+     {
+      "a": "J. Tatum 30+ Points",
+      "b": "Pritchard 20+",
+      "lift": null,
+      "n": null,
+      "phi": null,
+      "why": "not estimated"
+     },
+     {
+      "a": "Queta 10+",
+      "b": "George 20+",
+      "lift": 0.812,
+      "n": 25,
+      "phi": -0.188,
+      "why": null
+     },
+     {
+      "a": "Queta 10+",
+      "b": "Pritchard 20+",
+      "lift": 0.962,
+      "n": 102,
+      "phi": -0.025,
+      "why": null
+     },
+     {
+      "a": "George 20+",
+      "b": "Pritchard 20+",
+      "lift": 0.667,
+      "n": 26,
+      "phi": -0.183,
+      "why": null
+     }
+    ]
+   },
+   "cost": 79.97,
+   "cost_per": 0.2143,
+   "date": "2026-12-30",
+   "espn_event_id": "401910222",
+   "exit": "sold",
+   "game": "BOS vs CHI",
+   "games": [
+    {
+     "key": "26DEC30BOSCHI",
+     "label": "BOS @ CHI"
+    }
+   ],
+   "hedges": [],
+   "held_back": 373.13,
+   "id": "9e521af498",
+   "label": "BOS win + No J. Tatum 30+ Points + N. Queta 10+ Points + P. George 20+ Points + P. Pritchard 20+ Points",
+   "legs": [
+    {
+     "actual": "115–100",
+     "by": 15,
+     "hit": true,
+     "side": "Yes",
+     "text": "BOS win"
+    },
+    {
+     "actual": "24 pts",
+     "by": -6,
+     "hit": true,
+     "side": "No",
+     "text": "J. Tatum 30+ Points"
+    },
+    {
+     "actual": "11 pts",
+     "by": 1,
+     "hit": true,
+     "side": "Yes",
+     "text": "N. Queta 10+ Points"
+    },
+    {
+     "actual": "25 pts",
+     "by": 5,
+     "hit": true,
+     "side": "Yes",
+     "text": "P. George 20+ Points"
+    },
+    {
+     "actual": "27 pts",
+     "by": 7,
+     "hit": true,
+     "side": "Yes",
+     "text": "P. Pritchard 20+ Points"
+    }
+   ],
+   "legs_n": 5,
+   "night": "2026-12-30",
+   "notes": [],
+   "opp": "CHI",
+   "pipeline": null,
+   "pnl": 292.28,
+   "pnl_hedged": 292.28,
+   "qty": 373.13,
+   "result": "won",
+   "score": {
+    "after": [
+     [
+      28,
+      26
+     ],
+     [
+      57,
+      51
+     ],
+     [
+      95,
+      83
+     ]
+    ],
+    "final": [
+     115,
+     100
+    ],
+    "ot": null,
+    "regulation": [
+     115,
+     100
+    ],
+    "teams": [
+     "BOS",
+     "CHI"
+    ]
+   },
+   "short": "BOS · No Tatum 30 · Queta 10 · George 20 · Pritchard 20",
+   "sold_clock": null,
+   "sold_phase": "Final",
+   "states": {
+    "games": [
+     {
+      "away": "BOS",
+      "home": "CHI",
+      "key": "26DEC30BOSCHI"
+     }
+    ],
+    "legs": [
+     {
+      "game": "26DEC30BOSCHI",
+      "kind": "win",
+      "no": false,
+      "text": "BOS win"
+     },
+     {
+      "game": "26DEC30BOSCHI",
+      "kind": "player",
+      "no": true,
+      "text": "No · J. Tatum 30+ Points"
+     },
+     {
+      "game": "26DEC30BOSCHI",
+      "kind": "player",
+      "no": false,
+      "text": "N. Queta 10+ Points"
+     },
+     {
+      "game": "26DEC30BOSCHI",
+      "kind": "player",
+      "no": false,
+      "text": "P. George 20+ Points"
+     },
+     {
+      "game": "26DEC30BOSCHI",
+      "kind": "player",
+      "no": false,
+      "text": "P. Pritchard 20+ Points"
+     }
+    ],
+    "moments": [
+     {
+      "cash": 79.97,
+      "games": {
+       "26DEC30BOSCHI": {
+        "away": 22,
+        "clock": "4:18",
+        "home": 19,
+        "period": 1,
+        "phase": "live"
+       }
+      },
+      "kind": "buy",
+      "legs": [
+       {
+        "need": 1,
+        "now": 3,
+        "status": "open"
+       },
+       {
+        "need": 30,
+        "now": 0,
+        "status": "open"
+       },
+       {
+        "need": 10,
+        "now": 3,
+        "status": "open"
+       },
+       {
+        "need": 20,
+        "now": 10,
+        "status": "open"
+       },
+       {
+        "need": 20,
+        "now": 6,
+        "status": "open"
+       }
+      ],
+      "utc": "2026-12-31T01:26Z"
+     },
+     {
+      "cash": 372.25,
+      "games": {
+       "26DEC30BOSCHI": {
+        "away": 115,
+        "clock": "0.0",
+        "home": 100,
+        "period": 4,
+        "phase": "final"
+       }
+      },
+      "kind": "sell",
+      "legs": [
+       {
+        "need": 1,
+        "now": 15,
+        "status": "hit"
+       },
+       {
+        "need": 30,
+        "now": 24,
+        "status": "hit"
+       },
+       {
+        "need": 10,
+        "now": 11,
+        "status": "hit"
+       },
+       {
+        "need": 20,
+        "now": 25,
+        "status": "hit"
+       },
+       {
+        "need": 20,
+        "now": 27,
+        "status": "hit"
+       }
+      ],
+      "utc": "2026-12-31T03:30Z"
+     },
+     {
+      "cash": null,
+      "games": {
+       "26DEC30BOSCHI": {
+        "away": 115,
+        "clock": "0.0",
+        "home": 100,
+        "period": 4,
+        "phase": "final"
+       }
+      },
+      "kind": "final",
+      "legs": [
+       {
+        "need": 1,
+        "now": 15,
+        "status": "hit"
+       },
+       {
+        "need": 30,
+        "now": 24,
+        "status": "hit"
+       },
+       {
+        "need": 10,
+        "now": 11,
+        "status": "hit"
+       },
+       {
+        "need": 20,
+        "now": 25,
+        "status": "hit"
+       },
+       {
+        "need": 20,
+        "now": 27,
+        "status": "hit"
+       }
+      ],
+      "utc": "2026-12-31T03:23Z"
+     }
+    ]
+   },
+   "team": "BOS",
+   "when": "2026-12-30T19:30"
+  },
+  {
+   "back": 0.0,
+   "buy_clock": "Q1 4:02",
+   "buy_phase": "Q1",
+   "correlations": {
+    "before": "2026-12-30",
+    "cross_team": false,
+    "joint": [
+     {
+      "hi": 0.3521,
+      "independent": 0.2011,
+      "k": 21,
+      "legs": [
+       "CHI win",
+       "Giddey 15+"
+      ],
+      "lift": 1.243,
+      "lo": 0.1697,
+      "n": 84,
+      "p": 0.25,
+      "team": "CHI"
+     }
+    ],
+    "last_game": "2026-12-29",
+    "legs": [
+     {
+      "hist": {
+       "hi": 0.4777,
+       "k": 44,
+       "lo": 0.3017,
+       "n": 114,
+       "p": 0.386
+      },
+      "label": "CHI win",
+      "team": "CHI"
+     },
+     {
+      "hist": {
+       "hi": 0.6159,
+       "k": 43,
+       "lo": 0.4068,
+       "n": 84,
+       "p": 0.5119
+      },
+      "label": "Giddey 15+",
+      "team": "CHI"
+     }
+    ],
+    "lift": 1.243,
+    "pairs": [
+     {
+      "a": "CHI win",
+      "b": "Giddey 15+",
+      "lift": 1.243,
+      "n": 84,
+      "phi": 0.2,
+      "why": null
+     }
+    ]
+   },
+   "cost": 50.0,
+   "cost_per": 0.0788,
+   "date": "2026-12-30",
+   "espn_event_id": "401910222",
+   "exit": "held",
+   "game": "CHI vs BOS",
+   "games": [
+    {
+     "key": "26DEC30BOSCHI",
+     "label": "BOS @ CHI"
+    }
+   ],
+   "hedges": [],
+   "held_back": 0.0,
+   "id": "f6e88e736d",
+   "label": "CHI win + J. Giddey 15+ Points",
+   "legs": [
+    {
+     "actual": "100–115",
+     "by": -15,
+     "hit": false,
+     "side": "Yes",
+     "text": "CHI win"
+    },
+    {
+     "actual": "8 pts",
+     "by": -7,
+     "hit": false,
+     "side": "Yes",
+     "text": "J. Giddey 15+ Points"
+    }
+   ],
+   "legs_n": 2,
+   "night": "2026-12-30",
+   "notes": [],
+   "opp": "BOS",
+   "pipeline": null,
+   "pnl": -50.0,
+   "pnl_hedged": -50.0,
+   "qty": 634.51,
+   "result": "lost",
+   "score": {
+    "after": [
+     [
+      26,
+      28
+     ],
+     [
+      51,
+      57
+     ],
+     [
+      83,
+      95
+     ]
+    ],
+    "final": [
+     100,
+     115
+    ],
+    "ot": null,
+    "regulation": [
+     100,
+     115
+    ],
+    "teams": [
+     "CHI",
+     "BOS"
+    ]
+   },
+   "short": "CHI · Giddey 15",
+   "sold_clock": null,
+   "sold_phase": null,
+   "states": {
+    "games": [
+     {
+      "away": "BOS",
+      "home": "CHI",
+      "key": "26DEC30BOSCHI"
+     }
+    ],
+    "legs": [
+     {
+      "game": "26DEC30BOSCHI",
+      "kind": "win",
+      "no": false,
+      "text": "CHI win"
+     },
+     {
+      "game": "26DEC30BOSCHI",
+      "kind": "player",
+      "no": false,
+      "text": "J. Giddey 15+ Points"
+     }
+    ],
+    "moments": [
+     {
+      "cash": 50.0,
+      "games": {
+       "26DEC30BOSCHI": {
+        "away": 24,
+        "clock": "4:02",
+        "home": 21,
+        "period": 1,
+        "phase": "live"
+       }
+      },
+      "kind": "buy",
+      "legs": [
+       {
+        "need": 1,
+        "now": -3,
+        "status": "open"
+       },
+       {
+        "need": 15,
+        "now": 5,
+        "status": "open"
+       }
+      ],
+      "utc": "2026-12-31T01:27Z"
+     },
+     {
+      "cash": null,
+      "games": {
+       "26DEC30BOSCHI": {
+        "away": 115,
+        "clock": "0.0",
+        "home": 100,
+        "period": 4,
+        "phase": "final"
+       }
+      },
+      "kind": "final",
+      "legs": [
+       {
+        "need": 1,
+        "now": -15,
+        "status": "missed"
+       },
+       {
+        "need": 15,
+        "now": 8,
+        "status": "missed"
+       }
+      ],
+      "utc": "2026-12-31T03:23Z"
+     }
+    ]
+   },
+   "team": "CHI",
+   "when": "2026-12-30T19:26"
+  },
   {
    "back": 82.44,
    "buy_clock": null,
